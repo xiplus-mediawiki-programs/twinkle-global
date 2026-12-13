@@ -22,11 +22,11 @@ try:
 except Exception as e:
     print(e)
     print(r.text)
-    exit()
+    exit(1)
 
-if result['query']['wikisets'][0]['id'] != '7' or result['query']['wikisets'][0]['name'] != 'Opted-out of global sysop wikis':
+if result['query']['wikisets'][0]['id'] != 7 or result['query']['wikisets'][0]['name'] != 'Opted-out of global sysop wikis':
     print('API error')
-    exit()
+    exit(1)
 
 fullFilename = os.path.join(BASEDIR, '..', 'src', 'morebits.js')
 
@@ -40,7 +40,7 @@ try:
     pos2 = jsText.index(FLAG2)
 except ValueError:
     print('Flag not found')
-    exit()
+    exit(1)
 
 allText = ''
 for wiki in result['query']['wikisets'][0]['wikisnotincluded'].values():
