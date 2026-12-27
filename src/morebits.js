@@ -181,7 +181,6 @@ MorebitsGlobal.nonGSWikis = [
 	'nowiki',
 	'plwiki',
 	'plwikisource',
-	'plwiktionary',
 	'ptwiki',
 	'rowiki',
 	'ruwiki',
